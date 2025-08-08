@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Tuition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            
+            background-image: url("Logo.jpg");
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: 'Poppins', sans-serif;
+            background-color: #000;
+        }
+
+        .tuition-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+        }
+
+        .content {
+            max-width: 600px;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            border-radius: 10px;
+            line-height: 1.8;
+            font-size: 18px;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e90ff; 
+        }
+        
+        .contact {
+            margin-top: 30px;
+            font-weight: bold;
+        }
+
+        .contact a {
+            color: #1e90ff; 
+            text-decoration: none;
+        }
+        
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        ul li {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        .nav-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+            background-color: rgba(17, 24, 39, 0.9);
+            z-index: 100;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 600px) {
+            .content {
+                padding: 20px;
+                font-size: 16px;
+                margin: 20px auto;
+            }
+            .tuition-section {
+                padding: 60px 10px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <nav class="nav-bar">
+        <a href="home.html" class="nav-link">Home</a>
+        <a href="maths.html" class="nav-link">Maths</a>
+        <a href="physics.html" class="nav-link">Physics</a>
+        <a href="geography.html" class="nav-link">Geography</a>
+    </nav>
+
+    <div class="tuition-section">
+        <div class="content">   
+            <p><strong>Tutor:</strong> Ali Shaik</p>
+            <ul class="list-disc list-inside mt-4">
+                <li>Achieved an A in NSC FINALS for Maths</li>
+                <li>1st year BSc in IT</li>
+            </ul>
+            <p class="mt-4">Includes doing past papers and revision of past topics</p>
+            <div class="contact">
+                Contact:
+                <ul>
+                    <li><a href="tel:‪+27660436607‬">066 043 6607</a> | <a href="https://wa.me/27660436607" target="_blank">WhatsApp</a></li>
+                    <li>Email: <a href="mailto:shaik.mk1111@gmail.com">shaik.mk1111@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
